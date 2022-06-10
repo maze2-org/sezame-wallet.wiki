@@ -1,5 +1,3 @@
-Welcome to the sezame-wallet wiki!
-
 **Terms and Conditions of Sezame Wallet**
 
 **Effective Date: June 7, 2022**
